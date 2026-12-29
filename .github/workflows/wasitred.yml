@@ -24,4 +24,4 @@ jobs:
       - name: Show verdict
         env:
           VERDICT: ${{ steps.wasitred.outputs.verdict }}
-        run: echo "WasItRed verdict: $VERDICT"
+        run: echo "WasItRed verdict $VERDICT"
