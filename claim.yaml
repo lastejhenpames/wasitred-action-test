@@ -1,0 +1,5 @@
+claim: add returns the sum
+scope:
+  - calc.py
+expected_tests:
+  - tests/test_calc.py::test_add
